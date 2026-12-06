@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: dental_saas_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dental_admin
+      POSTGRES_PASSWORD: dental_secret
+      POSTGRES_DB: dental_saas
+    ports:
+      - "5432:5432"
+    volumes:
+      - dental_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dental_admin -d dental_saas"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  dental_pg_data:

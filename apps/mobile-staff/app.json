@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "DentalCare Admin Staff",
+    "slug": "dentalcare-staff",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dentalclinic.staff"
+    },
+    "android": {
+      "package": "com.dentalclinic.staff"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

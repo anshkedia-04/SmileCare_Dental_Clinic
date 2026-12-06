@@ -1,0 +1,31 @@
+{
+  "name": "dental-clinic-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant SaaS Dental Clinic Management System (Backend, Web Dashboards, Expo Mobile Apps)",
+  "workspaces": [
+    "packages/*",
+    "apps/backend",
+    "apps/web-admin",
+    "apps/web-doctor"
+  ],
+  "scripts": {
+    "start:all": "node scripts/start-all.mjs",
+    "dev:postgres": "npm --workspace=@dental/backend run dev:postgres",
+    "dev:backend": "npm --workspace=@dental/backend run dev",
+    "dev:web-admin": "npm --workspace=@dental/web-admin run dev",
+    "dev:web-doctor": "npm --workspace=@dental/web-doctor run dev",
+    "dev:mobile-patient": "npm --prefix apps/mobile-patient start",
+    "dev:mobile-doctor": "npm --prefix apps/mobile-doctor start",
+    "dev:mobile-staff": "npm --prefix apps/mobile-staff start",
+    "build:shared": "npm --workspace=@dental/shared run build",
+    "build:backend": "npm --workspace=@dental/backend run build",
+    "build:web-admin": "npm --workspace=@dental/web-admin run build",
+    "build:web-doctor": "npm --workspace=@dental/web-doctor run build",
+    "build:all": "npm run build:shared && npm run build:backend && npm run build:web-admin && npm run build:web-doctor",
+    "test:backend": "npm --workspace=@dental/backend test",
+    "prisma:generate": "npm --workspace=@dental/backend run prisma:generate",
+    "prisma:migrate": "npm --workspace=@dental/backend run prisma:migrate",
+    "prisma:seed": "npm --workspace=@dental/backend run prisma:seed"
+  }
+}

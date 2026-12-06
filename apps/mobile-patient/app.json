@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "DentalCare Patient",
+    "slug": "dentalcare-patient",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dentalclinic.patient"
+    },
+    "android": {
+      "package": "com.dentalclinic.patient"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

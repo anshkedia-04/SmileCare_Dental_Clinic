@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "DentalCare Doctor",
+    "slug": "dentalcare-doctor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dentalclinic.doctor"
+    },
+    "android": {
+      "package": "com.dentalclinic.doctor"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
