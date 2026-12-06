@@ -5,7 +5,7 @@ import { PatientPortalView } from './PatientPortalView';
 import { DoctorPortalView } from './DoctorPortalView';
 import { AdminPortalView } from './AdminPortalView';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:4500';
+const API_BASE = import.meta.env.VITE_API_URL || (import.meta.env.PROD ? '' : 'http://localhost:4500');
 const SESSION_STORAGE_KEY = 'smilecare_portal_session';
 
 const DEMO_SHORTCUTS: DemoShortcut[] = [

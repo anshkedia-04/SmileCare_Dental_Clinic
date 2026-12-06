@@ -2,6 +2,9 @@
   "name": "dental-clinic-management-system",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "description": "Multi-tenant SaaS Dental Clinic Management System (Backend, Web Dashboards, Expo Mobile Apps)",
   "workspaces": [
     "packages/*",
@@ -11,6 +14,7 @@
   ],
   "scripts": {
     "start:all": "node scripts/start-all.mjs",
+    "start:prod": "npm --workspace=@dental/backend run prisma:push:prod && npm --workspace=@dental/backend run prisma:seed && npm --workspace=@dental/backend run start",
     "dev:postgres": "npm --workspace=@dental/backend run dev:postgres",
     "dev:backend": "npm --workspace=@dental/backend run dev",
     "dev:web-admin": "npm --workspace=@dental/web-admin run dev",
