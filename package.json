@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": ">=20.0.0"
+    "node": "22.x"
   },
   "description": "Multi-tenant SaaS Dental Clinic Management System (Backend, Web Dashboards, Expo Mobile Apps)",
   "workspaces": [

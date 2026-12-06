@@ -9,7 +9,7 @@ services:
     name: smilecare-dental-clinic
     runtime: node
     plan: free
-    buildCommand: npm install --include=dev && npm run build:all && npm --workspace=@dental/backend run prisma:generate
+    buildCommand: npm install --include=dev && npm --workspace=@dental/backend run prisma:generate && npm run build:all
     startCommand: npm run start:prod
     healthCheckPath: /api/v1/health
     envVars:
